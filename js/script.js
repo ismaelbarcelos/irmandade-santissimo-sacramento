@@ -1,83 +1,81 @@
+// galeria de imagens antigas 
+
+const galeriaAntiga = [
+"imagem/antigas/img1.png",
+"imagem/antigas/img2.png",
+"imagem/antigas/img3.png",
+"imagem/antigas/img4.png", 
+"imagem/antigas/img5.png",
+];
+
+const galeriaHistorica = document.querySelector(".gallery-grid-historica");
+
+galeriaAntiga.forEach((antiga,index) => { 
+    galeriaHistorica.innerHTML += `  
+    
+    <figure class="gallery-card gallery-card-${index + 1}">
+            <button class="gallery-photo gallery-image-button" type="button" data-lightbox-image="${antiga}" data-lightbox-alt="Igreja histórica em luz dourada" aria-label="Ampliar imagem: Igreja histórica em luz dourada">
+            <img src="${antiga}" alt="Igreja histórica em luz dourada">
+            </button>
+            <figcaption><span>Templo e comunidade</span><strong>A Igreja Matriz</strong><b aria-hidden="true">↗</b></figcaption>
+          </figure>
+
+          `;
+});
+
+// galeria de imagens configuração 
+
+const galeria = [
+  
+   
+   
+     
+   "imagem/imagem5.jpg",  
+   "imagem/imagem6.jpeg",
+   "imagem/imagem7.jpeg",  
+   "imagem/imagem8.jpeg", 
+   "imagem/imagem9.jpeg",
+
+
+]
+
+
+const galleryGrid = document.querySelector(".gallery-grid-atual");
+
+galeria.forEach((imagem,index) => { 
+    galleryGrid.innerHTML += `  
+    
+    <figure class="gallery-card gallery-card-${index + 1}">
+            <button class="gallery-photo gallery-image-button" type="button" data-lightbox-image="${imagem}" data-lightbox-alt="Igreja histórica em luz dourada" aria-label="Ampliar imagem: Igreja histórica em luz dourada">
+            <img src="${imagem}" alt="Igreja histórica em luz dourada">
+            </button>
+            <figcaption><span>Templo e comunidade</span><strong>A Igreja Matriz</strong><b aria-hidden="true">↗</b></figcaption>
+          </figure>
+
+          `;
+});
 
 
 
 
 
+// zoom das imagens configuração
 
+const lightbox = document.querySelector('.lightbox');
+const lightboxImage = document.querySelector('.lightbox-image');
 
-document.addEventListener("DOMContentLoaded", function () {
-
-  const botoes = document.querySelectorAll(".menu button");
-  const fotos = document.querySelectorAll(".foto");
-
-  botoes.forEach(botao => {
-    botao.addEventListener("click", () => {
-
-      /* remove ativo de todos */
-      botoes.forEach(b => b.classList.remove("ativo"));
-
-      /* adiciona ativo no clicado */
-      botao.classList.add("ativo");
-
-      const filtro = botao.dataset.filter;
-
-      fotos.forEach(foto => {
-        if (filtro === "all" || foto.classList.contains(filtro)) {
-          foto.style.display = "block";
-        } else {
-          foto.style.display = "none";
-        }
-      });
-
+if (lightbox && lightboxImage) {
+  document.querySelectorAll('[data-lightbox-image]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      lightboxImage.src = trigger.dataset.lightboxImage;
+      lightboxImage.alt = trigger.dataset.lightboxAlt || '';
+      lightbox.showModal();
     });
   });
 
-});
-
-
-// mudar background click
-
-const botao = document.getElementById("botaoMenu"); 
-const navBackground = document
-.getElementById("nav_group");
-
-
-let backAtivo;
-botao.addEventListener('click',function(){
-
-if(backAtivo){
- navBackground.style.backgroundColor = '#fbfbfb2f';
-  backAtivo = false;
-}else if(!backAtivo){
-   navBackground.style.backgroundColor = '#ffffff';
-   backAtivo = true;
+  lightbox.addEventListener('click', (event) => {
+    if (event.target === lightbox) {
+      lightbox.close();
+    }
+  });
 }
-
-
-
-})
-
-
-
-// ligth box 
-
-const imagens = document.querySelectorAll("#fotos_antiga img");
-const lightbox = document.getElementById("lightbox");
-const imagemLightbox = document.getElementById("imagemLightbox");
-const fechar = document.querySelector(".fechar");
-
-imagens.forEach(imagem => {
-
-    imagem.addEventListener("click", () => {
-
-        imagemLightbox.src = imagem.src;
-        imagemLightbox.alt = imagem.alt;
-
-        lightbox.style.display = "flex";
-    });
-
-});
-
-fechar.addEventListener("click", () => {
-    lightbox.style.display = "none";
-});

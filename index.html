@@ -1,599 +1,330 @@
 <!doctype html>
-<html lang="pt">
+<html lang="pt-BR">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Santissimo Sacramento</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="theme-color" content="#f8f6f0">
+    <meta
+      name="description"
+      content="Conheça a história, a missão e a devoção da Irmandade do Santíssimo Sacramento da Igreja Matriz de São José, fundada em Granja em 1759."
+    >
+    <title>Irmandade do Santíssimo Sacramento | Granja, Ceará</title>
 
-    <link rel="stylesheet" type="text/css" href="./style.css/style.css">
-    <link rel="stylesheet" type="text/css" href="./style.css/corrosel.css">
-    <link rel="stylesheet" type="text/css" href="./js/script.js">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
- <!--configs do menu-->
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-<script src="https://kit.fontawesome.com/7454a8b3ff.js" crossorigin="anonymous"></script>
-
-
-
-<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init()
-</script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/style.css/style.css">
   </head>
 
   <body>
+    <header class="site-header">
+      <a
+        href="#inicio"
+        class="brand"
+        aria-label="Irmandade do Santíssimo Sacramento, início"
+      >
+        <span class="brand-mark" aria-hidden="true">✝</span>
+        <span>
+          <strong>Irmandade do Santíssimo</strong>
+          <small>Igreja Matriz de São José · Granja, Ceará</small>
+        </span>
+      </a>
 
-      <div id="hero_content">
-        
-     <header id="nav_group">
+      <nav aria-label="Navegação principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="historia.html">História</a>
+        <a href="#missao">Nossa missão</a>
+        <a href="galeria.html">Galeria</a>
+      </nav>
 
-      <nav class="navbar navbar-expand-lg  navbar-dark ">
+      <a class="header-cta" href="#historia">
+        Conheça nossa história <span aria-hidden="true">↗</span>
+      </a>
+    </header>
 
+    <main>
+      <!-- Apresentação principal -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <img
+          src="imagem/Paroquia-Sao-Jose-Granja2.jpg"
+          alt="Fachada de uma igreja histórica ao entardecer"
+          class="hero-image"
+        >
+        <div class="hero-shade"></div>
 
-        <div id="area_logo">
-           <img id="logo_img" src="imagem/logo/logo_melhor.png" alt="">
-           <div>
-             <p>Irmandade do <br>Santíssimo Sacramento <br>Granja - Ceará </p>
-             <p></p>
-           <p></p>
-           </div>
-          
+        <div class="hero-content">
+          <span class="hero-kicker">
+            <i></i>
+            Fé que atravessa gerações
+          </span>
+          <h1 id="hero-title">
+            Uma história de<br>
+            <em>fé e devoção.</em>
+          </h1>
+          <p>
+            Desde 1759, guardando a presença de Cristo e servindo à comunidade
+            da Igreja Matriz de São José, em Granja.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#historia">
+              Descubra nossa história <span aria-hidden="true">↓</span>
+            </a>
+            <a class="text-link" href="#missao">
+              Nossa missão <span aria-hidden="true">→</span>
+            </a>
+          </div>
         </div>
 
-  <div class="container-fluid hamburguer_menu">
-
-    <button id="botaoMenu" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item">
-          <a class="nav-link " href="index.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="sobre.html">Sobre</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="galeria.html">Galeria</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="orações.html">Orações</a>
-        </li>
-       
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contato</a>
-        </li>
-      </ul>
-      <img id="cross_logo" src="imagem/logo/crosslogo.png" alt="">
-    </div>
-
-  </div>
-   
-</nav>
-
-     </header>
-
-       <div id="main">
-        
-           <img src="imagem/santissimo/santissimo3.jpeg
-        " alt="">
-       
-       
-       
-     <div id="apresentação">
-
-      <div id="apresentação_textos" data-aos="fade-up" data-aos-duration="1500"> 
-      
-      <h2 class="Airmandade cor_vinho"> Irmandade do</h2>
-      <h2 class="sacramento Santissimo_margin">Santíssimo</h2>
-       <h2 class="sacramento sacramento_margin">Sacramento</h2>
-
-       <div class="palavras_linhas"> 
-        <span class="traço_grande"></span>
-        <span class="icon_meio">◆</span>
-        <span class="traço_grande"></span>
+        <div class="hero-note">
+          <span>Fundada</span>
+          <strong>09 · 09 · 1759</strong>
+          <small>Granja, Ceará</small>
         </div>
 
-       <div style="margin-top: -90px;">
-        <p style="font-size: 1.2rem; font-weight: 400;">IGREJA MATRIZ DE SÃO JOSÉ</p>
-        <P style="font-size:1.3rem ;font-weight: 400; color: #D4AF37 ; margin-bottom: 20px; margin-top: -10px;">GRANJA - CE</P>
-       </div>
-
-       <div style="margin-top: -40px;" class="palavras_linhas">
-         <span class="traço_fe"></span>
-        <p class="palavra ">FÉ</p>
-        <span class="icon_fe">◆</span>
-         <p  class="palavra ">DEVOÇÃO </p>
-          <span class="icon_fe">◆</span>
-             <p  class="palavra ">TRADIÇÃO </p>
-              <span class="traço_fe"></span>
-
-       </div>
-       <p style="margin:6px ; font-size: 1.2rem;">"Louvado seja para sempre o Santísso Sacramento do Altar"</p>
-     
-
-      <button data-aos="fade-up" data-aos-duration="1900" class="btn  m-auto ">
-        <a href="#Ancorasobre">CONHEÇA NOSSA HISTÓRIA</a> 
-        <i style="margin: 5px; color: white;" class="fa-solid fa-chevron-right"></i>
-      </button>
-      </div>
-
-    </div>
-</div>  
-     
-</div>
-
-<div class="onda">
-  <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-    <path
-      fill="#D4AF37"
-      d="M0,64L80,74.7C160,85,320,107,480,106.7C640,107,800,85,960,74.7C1120,64,1280,64,1360,64L1440,64L1440,120L0,120Z">
-    </path>
-  </svg>
-</div>
-<div id="border_onda"></div>
-      
-
-    <!--Nossa  Historia 
-
-      <section data-aos="fade-up" data-aos-duration="1300" class="" id="sectionSobre">
-
-        <aside class="container m-auto d-flex justify-content-center align-items-center ">
-
-      <div> 
-      <h2 id="nossa">NOSSA HISTÓRIA</h2>
-      <h2 id="sobre">SOBRE A IRMANDADE</h2>
-      <h2 id="paroquia"> PARÓQUIA SÃO JOSÉ - GRANJA CE</h2>
-     <p class="traço">________________</p>
-      </div>
-     </aside>
-      </section>
--->
-   
-
-
-     <section  id="Ancorasobre" >
-
-    
-
-      <div  id="card_linha_do_tempo" data-aos="fade-up" data-aos-duration="1900" >
-       
-<h2 style="color: #2b0d0d; text-align: center; " class="font">LINHA DO TEMPO</h2>
-        <div class="linha_do_tempo">
-           
-             <span class="traço_historia"></span>
-          <span class="icon_meio">◆</span>
-          <span class="traço_historia"></span>
-          </div>
-
-      <section class="timeline">
-
-        
-
-    
-       
-  <div class="evento">
-     <div class="ponto"></div>
-    <img src="imagem/historia_logos/chapel.png" alt="">
-    <p class="ano">1759</p>
-    <p class="resumo">Fundação da Irmandade
-    <br>09 de setembro</p>
- </div>
-
-
-
-  <div class="evento">
-     <div class="ponto"></div>
-    <img src="imagem/historia_logos/letter.png" alt="">
-    <p class="ano">1854</p>
-      <p class="resumo">Aprovação do Compromisso<br>
-      Lei n° 691, de 29 de outubro</p>
- </div>
-
-
-
-  <div class="evento">
-     <div class="ponto"></div>
-    <img src="imagem/historia_logos/group.png" alt="">
-    <p class="ano">1917</p>
-      <p class="resumo">Aprovação do novo Compromisso<br>
-      e reorganização da Irmandade <br>
-      08 de dezembro</p>
- </div>
-
- 
-
-   <div class="evento">
-     <div class="ponto"></div>
-    <img src="imagem/historia_logos/open-book.png" alt="">
-    <p class="ano">1944</p>
-      <p class="resumo">Reforma do Compromisso<br>Decreto 147 do Concilio Plenário<br> Brasileiro, aprovado em 20 de maio</p>
- </div>
-
-
-
-  <div class="evento">
-     <div class="ponto"></div>
-    <img  src="imagem/historia_logos/eucharist.png" alt="">
-    <p class="ano">HOJE</p>
-      <p class="resumo">Continuidade da missão e da<br>devoção ao Santíssimo Sacramento</p>
- </div>
-</section>
-</div>
-</div>
-
-</section>
-
-
-<div class="onda">
-  <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-    <path
-      fill="#D4AF37"
-      d="M0,64L80,74.7C160,85,320,107,480,106.7C640,107,800,85,960,74.7C1120,64,1280,64,1360,64L1440,64L1440,120L0,120Z">
-    </path>
-  </svg>
-</div>
-
-
-
-<section style="background-color: #f5f0e6;"> 
-
- <div class="container" id="nossa_historia" >
-
- <div data-aos="fade-up" data-aos-duration="1600"> 
-  <h2 style="color: #2b0d0d; text-align: center;">NOSSA HISTÓRIA</h2>
-
-     <div style="display: flex;justify-content: center;" class="linhas_historia">
-           
-             <span class="traço_historia"></span>
-          <span class="icon_meio">◆</span>
-          <span class="traço_historia"></span>
-          </div>
-</div>
-        <div class="row">
-        
-          <div data-aos="fade-right" data-aos-duration="1600"
-          
-          class="col-md-4" id="igreja_antiga">
-          <img class="img-fluid" src="imagem/Igreja-São-José-Granja.jpg" alt="">
-          <img class="img-fluid" src="imagem/Paroquia-Sao-Jose-Granja2.jpg" alt="">
-
+        <div class="hero-bottom">
+          <span>IGREJA MATRIZ DE SÃO JOSÉ</span>
+          <span>TRADIÇÃO · ADORAÇÃO · SERVIÇO</span>
         </div>
-
-        <div class="col-md-6">
-
-          
-
-       
-
-          <div id="texto_historia" data-aos="fade-left" data-aos-duration="1600"  >
-            <p>
-              A Irmandade do Santíssimo Sacramento da Igreja Matriz de São José, em Granja, possui uma tradição centenária dedicada ao culto e à adoração de Nosso Senhor Jesus Cristo presente na Eucaristia.
-            </p>
-
-            <p>
-              Sua fundação ocorreu em 9 de setembro de 1759, na então Igreja Matriz de São José da Macaboqueira, sendo uma das mais antigas associações religiosas da região. Os primeiros registros documentam a eleição de seus dirigentes e a organização dos irmãos para promover a honra e o louvor ao Santíssimo Sacramento
-            </p>
-
-            <p>
-              Ao longo de sua história, a irmandade teve seu compromisso aprovado pela Lei nº 691, de 29 de outubro de 1854. Posteriormente, foi reorganizada em 8 de dezembro de 1917 e teve seu compromisso reformado em 1944, adaptando-se às orientações da Igreja e preservando sua missão original.
-            </p>
-
-
-            <p>
-              Até os dias atuais, a irmandade continua promovendo a devoção à Divina Eucaristia e contribuindo para a vida religiosa da Paróquia de São José de Granja.
-            </p>
-
-             <button>Ler mais</button>
-          </div>
-         
-
-        </div>
-          
-      </div>
-
-          </div>
-
-</section>
-
-<!--Imagens Antigas-->
-
-<section id="section_antiga">
-  <div class="container">
-    <div class="row">
-
-       <div data-aos="fade-up" data-aos-duration="1600"> 
-  <h2 style="color: #2b0d0d; text-align: center;">MEMÓRIAS DA IRMANDADE</h2>
-
-
-
-     <div style="display: flex;justify-content: center;" class="linhas_historia">
-           
-             <span class="traço_memoria"></span>
-          <span class="icon_meio">◆</span>
-          <span class="traço_memoria"></span>
-    
-          </div>
-     <p style="text-align: center;">
-        Registros que preservam a história e a memória
-        da nossa Irmandade.
-    </p>
-       
-</div>
-
-
-
-
-
-      <div id="fotos_antiga" class="col-md-10">
-
-
-
-        <img class="img-fluid" src="imagem/antigas/img1.png" alt="">
-
-         <img class="img-fluid" src="imagem/antigas/img5.png" alt="">
-
-          <img class="img-fluid" src="imagem/antigas/img3.png" alt="">
-
-           <img class="img-fluid" src="imagem/antigas/img4.png" alt="">
-
-            <img class="img-fluid" src="imagem/antigas/img2.png" alt="">
-
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Lightbox -->
-<div class="lightbox" id="lightbox">
-    <span class="fechar">&times;</span>
-    <img id="imagemLightbox" src="" alt="">
-</div>
-
-<!-- Fim Imagens Antigas-->
-
-
-<!-- Nossa Missão-->
-
-<section id="nossa_missao"> 
-
-  <div id="nossa_missaoIMG">
-  <img src="imagem/santissimo/nossamissao.png" alt="">
- </div>
-  <div id="missao_conteudo"> 
-    <h2 >NOSSA MISSÃO</h2>
-
-     <div style="display: flex;justify-content:center;" class="linhas_historia">
-           
-             <span class="traço_historia"></span>
-          <span class="icon_meio">◆</span>
-          <span class="traço_historia"></span>
-
-        
-          </div>
-
-            <div id="missao_frase">
-           
-          <p> <span ><i class="fa-solid fa-quote-left aspas_grande"></i> </span>Promover a piedade e a devoção à Divina Eucaristia e manter com máxima decência o seu culto.</p>
-          <p>Preservar a tradição da irmandade.</p>
-          <p> Servir à Igreja e à comunidade.</p>
-          <p> Fortalecer a fé dos irmãos.</p>
-
-          </div>
-          
-</div>
-         
-</section>
-
-<!-- Fim Nossa Missão-->
-
-<!--Cards-->
-
-  <div id="nossas_atividades"> 
-    <h2 >NOSSAS ATIVIDADES</h2>
-
-     <div style="display: flex;justify-content:center;" class="linhas_historia">
-           
-             <span class="traço_historia"></span>
-          <span class="icon_meio">◆</span>
-          <span class="traço_historia"></span>
-
-        
-          </div>
-          </div>
-
-<section data-aos="fade-up" data-aos-duration="1200" class="container-fluid " id="quadros">
-
-  
-
-  <div class="container-fluid ">
-  <div class="row justify-content-center g-5">
-    <div class="col-md-3 cards ">
-      <div class=" pt-4 text-center">
-      
-        <img  src="imagem/historia_logos/eucharist.png" alt="">
-        <h3>
-          Devoção Eucarística
-        </h3>
-        <p>Promover e perpetuar o culto ao Santíssimo </p> Sacramento através da adoração e veneração.
-      </div>
-    </div>
-    <div class="col-md-3 cards ">
-      <div class="pt-4 text-center">
-        <i class="fa-solid fa-people-group"></i>
-        <h3>Fraternidade</h3>
-        <p>Cultivar laços de união e caridade entre os membros da nossa comunidade.</p>
-      </div>
-    </div>
-    <div class="col-md-3 cards ">
-      <div class=" pt-4 text-center">
-        <i class="fa-solid fa-church"></i>
-        <h3>Tradição</h3>
-        <p>Profissão de fé que resume as verdades fundamentais da Igreja.</p>
-        
-</p>
-      </div>
-    </div>
-    
-  </div>
-</div>
-
-
-</section>
-
-<!--fim Cards-->
-
-<!--/* memorias e galeria */ --> 
-
-
-  <section data-aos="fade-up" data-aos-duration="1300" class="" id="sectionSobre">
-        <aside class="container m-auto d-flex justify-content-center align-items-center ">
-
-      <div> 
-      <h2 id="galeria">Galeria</h2>
-      <button class="btn btngaleria"><a href="#">Ir a Galeria</a></button>
-      
-     <p class="traço">________________</p>
-     
-      </div>
-     </aside>
       </section>
 
+      <!-- Missão e inspiração -->
+      <section class="intro" id="missao">
+        <div class="intro-stamp" aria-hidden="true">
+          <span>1759</span>
+          <b>✳</b>
+          <span>GRANJA · CE</span>
+        </div>
 
+        <div class="intro-copy">
+          <span class="eyebrow">Uma irmandade, uma missão</span>
+          <h2>
+            Ao Santíssimo Sacramento,<br>
+            <em>todo louvor e adoração.</em>
+          </h2>
+          <p>
+            A Irmandade do Santíssimo Sacramento tem por fim promover a piedade
+            e a devoção à Divina Eucaristia, mantendo com a máxima decência o
+            seu culto. Uma missão que une gerações de fiéis em oração e serviço.
+          </p>
+          <a class="inline-link" href="#historia">
+            Conheça nossa trajetória <span aria-hidden="true">→</span>
+          </a>
+        </div>
 
-<!--/*fim memorias e galeria */ --> 
+        <div class="intro-quote">
+          <span class="quote-mark">“</span>
+          <blockquote>
+            Além disso, é uma obra de caridade cristã aceder às boas intenções
+            dos outros e contribuir para os seus bons propósitos.
+          </blockquote>
+          <cite>— São Francisco de Sales, <i>Filoteia</i>, II, 15</cite>
+        </div>
+      </section>
 
-<section class="container" id="fotos">
+      <!-- Linha do tempo histórica -->
+      <section class="history" id="historia">
+        <div class="history-top">
+          <div class="section-heading">
+            <span class="eyebrow">Memória viva</span>
+            <h2>Uma história que nos une.</h2>
+            <p>
+              Da primeira eleição às gerações de hoje, uma caminhada de fé
+              enraizada na comunidade de Granja.
+            </p>
+          </div>
 
-<div class="row justify-content-center ">
+          <div class="history-side-note">
+            <span class="gold-line"></span>
+            <p>“Porque estas Confrarias é bem as haja em todas as Igrejas.”</p>
+            <small>Constituições Primeiras do Arcebispado da Bahia, § 869</small>
+          </div>
+        </div>
 
-  <div class="col-md-5">
-    
-    
-    <img  src="imagem/imagem5.jpg"class="img-fluid" data-bs-toggle="modal"data-bs-target="#modalFoto" style="cursor: pointer;">
-    
-    
-  </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-year">1759</div>
+            <div class="timeline-marker"><span>01</span></div>
+            <div class="timeline-copy">
+              <h3>Fundação na Macaboqueira</h3>
+              <p>
+                A primeira eleição da Irmandade aconteceu em 9 de setembro, na
+                Igreja Matriz do Senhor São José da Macaboqueira, na Ribeira do
+                Curuayú.
+              </p>
+            </div>
+          </article>
 
-  <div class="col-md-5">
-    
-  </div>
-</div>
+          <article class="timeline-item">
+            <div class="timeline-year">1854</div>
+            <div class="timeline-marker"><span>02</span></div>
+            <div class="timeline-copy">
+              <h3>Compromisso aprovado</h3>
+              <p>
+                O compromisso da Irmandade foi aprovado pela Lei nº 691, de 29
+                de outubro.
+              </p>
+            </div>
+          </article>
 
+          <article class="timeline-item">
+            <div class="timeline-year">1917</div>
+            <div class="timeline-marker"><span>03</span></div>
+            <div class="timeline-copy">
+              <h3>Reorganização</h3>
+              <p>
+                D. José Tupinambá da Frota aprovou o compromisso em 27 de junho.
+                A Irmandade foi reorganizada em 8 de dezembro.
+              </p>
+            </div>
+          </article>
 
+          <article class="timeline-item">
+            <div class="timeline-year">1944</div>
+            <div class="timeline-marker"><span>04</span></div>
+            <div class="timeline-copy">
+              <h3>Compromisso reformado</h3>
+              <p>
+                O compromisso foi reformado conforme o Decreto 147 do Concílio
+                Plenário Brasileiro e aprovado em 20 de maio.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
 
+      <!-- Atuação e compromissos da Irmandade -->
+      <section class="mission">
+        <div class="mission-image">
+          <img
+            src="imagem/menuback.webp"
+            alt="Cálice e hóstia em altar, símbolo da devoção eucarística"
+          >
+          <div class="image-caption">ADORAÇÃO AO SANTÍSSIMO</div>
+        </div>
 
+        <div class="mission-content">
+          <span class="eyebrow">A vida da Irmandade</span>
+          <h2>
+            Presença, oração<br>
+            e serviço.
+          </h2>
+          <p>
+            O compromisso da Irmandade se expressa no cuidado com a liturgia,
+            na adoração e na presença fraterna junto à comunidade.
+          </p>
 
-<div class="modal fade" id="modalFoto" tabindex="-1">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content bg-transparent border-0">
-      <img src="imagem/imagem5.jpg" class="img-fluid rounded">
-    </div>
-  </div>
-</div>
+          <ul>
+            <li>
+              <span>01</span>
+              <div>
+                <strong>Adoração eucarística</strong>
+                <small>Adoração diurna ao Santíssimo, em comunhão com a comunidade.</small>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <strong>Festas e procissões</strong>
+                <small>Presença especial nas celebrações de Corpus Christi e da Semana Santa.</small>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <strong>Cuidado com o culto</strong>
+                <small>Zelo pelas alfaias, luzes e pelo decoro das celebrações litúrgicas.</small>
+              </div>
+            </li>
+          </ul>
 
+          <a class="inline-link" href="#galeria">
+            Veja a galeria <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
 
+      <!-- Galeria de imagens -->
+      <section class="gallery" id="galeria">
+        <div class="gallery-heading">
+          <div class="section-heading">
+            <span class="eyebrow">Fé em imagens</span>
+            <h2>A devoção que se vê.</h2>
+            <p>O testemunho de uma tradição viva, celebrada com fé pela comunidade.</p>
+          </div>
+          <a class="inline-link gallery-link" href="#contato">
+            Acompanhe a irmandade <span aria-hidden="true">→</span>
+          </a>
+        </div>
 
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card-1">
+            <div class="gallery-photo">
+              <img src="imagem/Paroquia-Sao-Jose-Granja2.jpg" alt="Igreja histórica em luz dourada">
+            </div>
+            <figcaption>
+              <span>Templo e comunidade</span>
+              <strong>A Igreja Matriz</strong>
+              <b aria-hidden="true">↗</b>
+            </figcaption>
+          </figure>
 
-</section>
+          <figure class="gallery-card gallery-card-2">
+            <div class="gallery-photo">
+              <img src="" alt="Cálice dourado com hóstia em altar">
+            </div>
+            <figcaption>
+              <span>Fé e adoração</span>
+              <strong>A Divina Eucaristia</strong>
+              <b aria-hidden="true">↗</b>
+            </figcaption>
+          </figure>
 
+          <figure class="gallery-card gallery-card-3">
+            <div class="gallery-photo">
+              <img src="imagem/imagemp1.jpeg" alt="Procissão católica tradicional com pálio">
+            </div>
+            <figcaption>
+              <span>Tradição e devoção</span>
+              <strong>A procissão</strong>
+              <b aria-hidden="true">↗</b>
+            </figcaption>
+          </figure>
+        </div>
 
-     <footer >
-       
-      
+        <p class="gallery-disclaimer">
+          Imagens ilustrativas. Fotografias históricas e da comunidade podem ser
+          adicionadas para completar este registro visual.
+        </p>
+      </section>
 
-    <section id="logo">
-      <img  src="imagem/santissimo-logo-fundo.png" alt=""> 
-       <div id="footerh2"> 
-      
-      <h2 id="Irmandade">Irmandade do</h2>
+      <!-- Encerramento -->
+      <section class="closing" id="contato">
+        <span class="closing-cross" aria-hidden="true">✳</span>
+        <span class="eyebrow">Uma tradição de mais de dois séculos</span>
+        <h2>
+          De geração em geração,<br>
+          <em>na presença do Santíssimo.</em>
+        </h2>
+        <p>
+          Irmandade do Santíssimo Sacramento · Igreja Matriz de São José ·
+          Granja, Ceará
+        </p>
+        <a href="#inicio" class="button button-outline">
+          Voltar ao início <span aria-hidden="true">↑</span>
+        </a>
+      </section>
+    </main>
 
-      <h2 class="Santissimo">Santíssimo Sacramento</h2>
-      </div>
- 
-      
-</section>
-<div id="footerpara"> 
-<p>Promovendo a devoção eucarística e a vida cristã em <br> comunidade através da fé, tradição e caridade fraterna. </p>
-      </div>
-
-      <h2 class="h2footer">NAVEGAÇÃO</h2>
-
-  <nav id="menufooter" class="nav flex-column ">
-  <a class="nav-link" href="#">Home</a>
-  <a class="nav-link" href="#">Sobre</a>
-   <a class="nav-link" href="galeria.html">Galeria</a>
-  <a class="nav-link" href="orações.html">Orações</a>
-  <a class="nav-link" href="#">Contato</a>
-</nav>
-
-<h2 class="h2footer">REDES SOCIAIS</h2>
-
- <a href="#"><i class="fa-brands fa-instagram insta"></i></a>
-
- <p id="direitos">© 2025 Irmandade do Santíssimo Sacramento. Todos os direitos reservados.</p>
-
-
-
-
-     </footer>
-
-
-  
-  
-
-  
-  
-
-
-
-
-
-
-    
-
-  
-
-
-
-
-    
-
-
-
-
-
- <!--pagina -->
-    <!--java -->
-
-    <script src="js/script.js"></script>
-
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init()
-</script>
-
-
-
-    
-    <script src="https://kit.fontawesome.com/7454a8b3ff.js" crossorigin="anonymous"></script>
-
-  
-    
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-  
-    
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
+    <footer class="footer">
+      <a href="#inicio" class="footer-brand">
+        <span aria-hidden="true">✝</span>
+        Irmandade do Santíssimo Sacramento
+      </a>
+      <span>Fundada em 9 de setembro de 1759</span>
+      <a href="#inicio">Granja · Ceará <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
 </html>
