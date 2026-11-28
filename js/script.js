@@ -10,6 +10,7 @@ const galeriaAntiga = [
 
 const galeriaHistorica = document.querySelector(".gallery-grid-historica");
 
+if (galeriaHistorica) {
 galeriaAntiga.forEach((antiga,index) => { 
     galeriaHistorica.innerHTML += `  
     
@@ -22,7 +23,7 @@ galeriaAntiga.forEach((antiga,index) => {
 
           `;
 });
-
+}
 // galeria de imagens configuração 
 
 const galeria = [
@@ -42,6 +43,7 @@ const galeria = [
 
 const galleryGrid = document.querySelector(".gallery-grid-atual");
 
+if (galleryGrid) {
 galeria.forEach((imagem,index) => { 
     galleryGrid.innerHTML += `  
     
@@ -54,7 +56,7 @@ galeria.forEach((imagem,index) => {
 
           `;
 });
-
+}
 
 
 
@@ -78,4 +80,11 @@ if (lightbox && lightboxImage) {
       lightbox.close();
     }
   });
+}
+
+const data = new Date();
+const year = data.getFullYear();
+const footerData = document.querySelector('.footer-note');
+if (footerData) {
+    footerData.textContent = `© ${year} Irmandade do Santíssimo Sacramento. Todos os direitos reservados.`;
 }

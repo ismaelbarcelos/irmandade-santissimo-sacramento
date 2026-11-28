@@ -242,7 +242,7 @@ a {
 .hero-note small {
   display: block;
   color: #e0d9ce;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.17em;
   text-transform: uppercase;
 }
@@ -250,12 +250,12 @@ a {
 .hero-note strong {
   display: block;
   margin: 8px 0;
-  font: 500 18px var(--font-display);
+  font: 500 19px var(--font-display);
   letter-spacing: 0.08em;
 }
 
 .hero-note small {
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.05em;
   text-transform: none;
 }
@@ -268,7 +268,7 @@ a {
   display: flex;
   justify-content: space-between;
   color: rgba(255, 255, 255, 0.78);
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.19em;
 }
 
@@ -334,7 +334,7 @@ a {
 .section-heading > p {
   max-width: 500px;
   color: var(--color-muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.9;
 }
 
@@ -344,7 +344,7 @@ a {
   gap: 12px;
   margin-top: 15px;
   color: var(--color-wine);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -366,12 +366,12 @@ a {
 .intro-quote blockquote {
   margin: 11px 0;
   color: #555047;
-  font: italic 15px / 1.75 var(--font-display);
+  font: italic 16px / 1.75 var(--font-display);
 }
 
 .intro-quote cite {
   color: #8b8378;
-  font-size: 9px;
+  font-size: 11px;
   font-style: normal;
 }
 
@@ -413,18 +413,18 @@ a {
 
 .history-side-note p {
   margin: 0 0 10px;
-  font: italic 15px / 1.6 var(--font-display);
+  font: italic 16px / 1.6 var(--font-display);
 }
 
 .history-side-note small {
   color: #80786e;
-  font-size: 9px;
+  font-size: 12px;
   line-height: 1.5;
 }
 
 .timeline {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   margin-top: 59px;
 }
 
@@ -482,14 +482,14 @@ a {
 
 .timeline-copy h3 {
   margin: 0 0 10px;
-  font: 500 17px var(--font-display);
+  font: 500 18px var(--font-display);
 }
 
 .timeline-copy p {
   max-width: 235px;
   margin: 0;
   color: #706a60;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.8;
 }
 
@@ -538,7 +538,7 @@ a {
 .mission-content > p {
   max-width: 410px;
   color: #756e64;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.9;
 }
 
@@ -558,7 +558,7 @@ a {
 .mission li > span {
   padding-top: 2px;
   color: #a7824c;
-  font: 500 14px var(--font-display);
+  font: 500 15px var(--font-display);
 }
 
 .mission li strong,
@@ -567,13 +567,13 @@ a {
 }
 
 .mission li strong {
-  font: 500 14px var(--font-display);
+  font: 500 15px var(--font-display);
 }
 
 .mission li small {
   margin-top: 5px;
   color: #7b746b;
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.65;
 }
 
@@ -1105,6 +1105,8 @@ a {
 
   .intro-stamp span {
     font-size: 7px;
+    margin-top:-9px
+     
   }
 
   .intro-stamp span:first-child {
@@ -1158,8 +1160,12 @@ a {
     padding-top: 40px;
   }
 
+    .timeline-copy h3 {
+    font-size: 16px;
+  }
+
   .timeline-copy p {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .mission {
